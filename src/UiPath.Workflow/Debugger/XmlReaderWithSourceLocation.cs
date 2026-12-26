@@ -67,7 +67,7 @@ internal class XmlReaderWithSourceLocation : XmlWrappingReader
                 // Push a null as a place holder. In XmlNodeType.Text part, we replace this
                 // null with real data. Why not pushing real data only without this place holder?
                 // Because in XmlNodeType.EndElement, we need to know whether there is Text. Think 
-                // about situation like <a>Text1<b><c>Text2</c></b>Text3</a>
+                // about a situation like <a>Text1<b><c>Text2</c></b>Text3</a>
                 // So, each time an Element starts, we push a place holder in the stack so that Start
                 // and End don't mis-match.
                 _contentStartLocationStack.Push(null);
@@ -104,7 +104,7 @@ internal class XmlReaderWithSourceLocation : XmlWrappingReader
         }
         else if (NodeType == XmlNodeType.Text)
         {
-            UnitTestUtility.Assert(_contentStartLocationStack.Count > 0, "Adding Text with out StartElement?");
+            UnitTestUtility.Assert(_contentStartLocationStack.Count > 0, "Adding Text without StartElement?");
             if (_contentStartLocationStack.Peek() == null)
             {
                 // no text was added since the last StartElement.
