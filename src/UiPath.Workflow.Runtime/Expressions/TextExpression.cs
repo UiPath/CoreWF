@@ -52,7 +52,7 @@ public static class TextExpression
         IList<string> result = isImplementation ? GetNamespacesForImplementation(root) : GetNamespaces(root);
         if (result.Count == 0 && !isImplementation && GetReferences(root).Count == 0)
         {
-            // If this is a public child, but there are no public setings, this activity was
+            // If this is a public child, but there are no public settings, this activity was
             // probably a default set as part of the activity definition; so fall back to the
             // implementation settings.
             result = GetNamespacesForImplementation(root);
@@ -83,7 +83,7 @@ public static class TextExpression
         IList<AssemblyReference> result = isImplementation ? GetReferencesForImplementation(root) : GetReferences(root);
         if (result.Count == 0 && !isImplementation && GetNamespaces(root).Count == 0)
         {
-            // If this is a public child, but there are no public setings, this activity was
+            // If this is a public child, but there are no public settings, this activity was
             // probably a default set as part of the activity definition; so fall back to the
             // implementation settings.
             result = GetReferencesForImplementation(root);

@@ -54,7 +54,7 @@ internal class ExecuteSynchronousExpressionWorkItem : ActivityExecutionWorkItem,
     /// <summary>
     /// Called each time a work item is acquired from the pool
     /// </summary>
-    /// <param name="parentInstance">The ActivityInstance containin the variable or argument that contains this expression</param>
+    /// <param name="parentInstance">The ActivityInstance containing the variable or argument that contains this expression</param>
     /// <param name="expressionActivity">The expression to evaluate</param>
     /// <param name="instanceId">The ActivityInstanceID to use for expressionActivity</param>
     /// <param name="resultLocation">Location where the result of expressionActivity should be placed</param>

@@ -112,7 +112,7 @@ namespace MS.Internal.Xaml.Context
             set { SetFlag(ObjectWriterFrameFlags.IsTypeConvertedObject, value); }
         }
 
-        // The following three flags are interrelated. See XamlObjectWritr.Logic_ShouldConvertKey
+        // The following three flags are interrelated. See XamlObjectWriter.Logic_ShouldConvertKey
         // for more details.
         public bool KeyIsUnconverted
         {
